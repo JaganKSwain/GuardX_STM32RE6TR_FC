@@ -1,0 +1,71 @@
+# =============================================================================
+# GuardX Project Master .gitignore
+# Ignores downloaded dependencies, build outputs, compiled artifacts, and IDE configs
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Node.js & SvelteKit Frontend
+# -----------------------------------------------------------------------------
+node_modules/
+frontend/node_modules/
+.svelte-kit/
+frontend/.svelte-kit/
+frontend/build/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*.local
+
+# npm / yarn / pnpm logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# -----------------------------------------------------------------------------
+# Embedded Rust (Cargo / Embassy)
+# -----------------------------------------------------------------------------
+target/
+firmware_rust/target/
+**/*.rs.bk
+*.rmeta
+
+# -----------------------------------------------------------------------------
+# C STM32 Firmware & Build Artifacts (GCC / Makefile / STM32CubeIDE)
+# -----------------------------------------------------------------------------
+Debug/
+Release/
+build/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+
+# -----------------------------------------------------------------------------
+# IDEs & Editors
+# -----------------------------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.clang-format
+.settings/
+
+# -----------------------------------------------------------------------------
+# OS & System Temp Files
+# -----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Trashes
+ehthru.dat
+ehthumbs.db
+Thumbs.db
+*.log
+*.tmp
